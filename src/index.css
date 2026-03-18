@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --color-ubl-50: #e6f3f9;
+  --color-ubl-100: #cce6f4;
+  --color-ubl-200: #99cdee;
+  --color-ubl-300: #66b5e8;
+  --color-ubl-400: #339ce2;
+  --color-ubl-500: #0083ca;
+  --color-ubl-600: #006aa2;
+  --color-ubl-700: #00507a;
+  --color-ubl-800: #003551;
+  --color-ubl-900: #001b29;
+}
+
+@layer base {
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+  }
+}

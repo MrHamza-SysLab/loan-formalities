@@ -1,0 +1,5 @@
+{
+  "name": "UBL Loan Simulator: Role-Based Experience",
+  "description": "An interactive banking training game with separate Customer and Loan Officer modes to learn loan application and approval processes.",
+  "requestFramePermissions": []
+}
